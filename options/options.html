@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings</title>
+  <link rel="stylesheet" href="options.css" />
+  <script defer src="options.js"></script>
+  <script defer src="../lib/storage.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Settings</h1>
+    <section class="grid-2">
+      <div>
+        <label>OpenAI API Key</label>
+        <input id="openaiKey" type="password" placeholder="sk-..." />
+      </div>
+      <div>
+        <label>Gemini API Key</label>
+        <input id="geminiKey" type="password" placeholder="AIza..." />
+      </div>
+    </section>
+    <section class="grid-2">
+      <div>
+        <label>Default Profession</label>
+        <select id="profession">
+          <option value="general">General</option>
+          <option value="medical">Medicine & Health</option>
+          <option value="cs">Computer Science & Engineering</option>
+        </select>
+      </div>
+      <div>
+        <label>Language</label>
+        <select id="language">
+          <option value="en">English</option>
+          <option value="tr">Turkish</option>
+        </select>
+      </div>
+    </section>
+    <div class="actions">
+      <button id="saveBtn">Save</button>
+      <div id="status" class="meta"></div>
+    </div>
+  </div>
+</body>
+</html>
+
+
